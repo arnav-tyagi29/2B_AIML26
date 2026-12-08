@@ -10,4 +10,4 @@ ud.on("exit", (code) => {
 });
 
 ud.emit("greet", "Utkarsh ");
-ud.emit("exit", 0);
+ud.emit("exit", 100);
